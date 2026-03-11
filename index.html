@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emebet Mesfin - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <div class="home-content">
+            <h1 class="name">EMEBET MESFIN</h1>
+            <div class="typing-container">
+                <h2 class="typing-text">
+                    <span id="typed-text"></span>
+                    <span class="cursor">|</span>
+                </h2>
+            </div>
+            <p class="intro-text">
+                Front-end developer skilled in HTML, CSS, and JavaScript. Experienced in turning Figma designs into
+                responsive websites.
+            </p>
+            <div class="button-group">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <button onclick="downloadCV()" class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Download CV
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="card">
+                    <h3 class="card-title">Who I Am</h3>
+                    <p class="card-text">
+                        Front-end developer skilled in HTML, CSS, and JavaScript. Experienced in turning Figma designs
+                        into responsive websites and building projects to grow in real-world development.
+                    </p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-envelope icon-purple"></i>
+                            <a href="mailto:elady473@gmail.com">elady473@gmail.com</a>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt icon-purple"></i>
+                            <span>Addis Ababa, Ethiopia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Achievements</h3>
+                    <ul class="achievement-list">
+                        <li>
+                            <span class="bullet">•</span>
+                            <span>Completed web development courses and projects</span>
+                        </li>
+                        <li>
+                            <span class="bullet">•</span>
+                            <span>Certifications from Ethiocoder and Awaqi</span>
+                        </li>
+                        <li>
+                            <span class="bullet">•</span>
+                            <span>Designed UI/UX prototypes in Figma</span>
+                        </li>
+                        <li>
+                            <span class="bullet">•</span>
+                            <span>Participated in coding challenges and hackathons</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-content">
+                <h3 class="subsection-title">Technical Skills</h3>
+                <div class="tech-skills-grid">
+                    <div class="skill-card" data-skill="html">
+                        <div class="skill-icon orange-gradient">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h4>HTML</h4>
+                    </div>
+
+                    <div class="skill-card" data-skill="css">
+                        <div class="skill-icon blue-gradient">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h4>CSS</h4>
+                    </div>
+
+                    <div class="skill-card" data-skill="javascript">
+                        <div class="skill-icon yellow-gradient">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h4>JavaScript</h4>
+                    </div>
+
+                    <div class="skill-card" data-skill="responsive">
+                        <div class="skill-icon green-gradient">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Responsive Design</h4>
+                    </div>
+
+                    <div class="skill-card" data-skill="uiux">
+                        <div class="skill-icon purple-gradient">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h4>UI/UX Design</h4>
+                    </div>
+
+                    <div class="skill-card" data-skill="figma">
+                        <div class="skill-icon pink-gradient">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                        <h4>Figma</h4>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Soft Skills</h3>
+                <div class="soft-skills">
+                    <span class="skill-tag">Communication</span>
+                    <span class="skill-tag">Creativity</span>
+                    <span class="skill-tag">Problem solving</span>
+                    <span class="skill-tag">Critical thinking</span>
+                    <span class="skill-tag">Collaboration</span>
+                    <span class="skill-tag">Quick understanding</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects and Practices</h2>
+            <p class="section-subtitle">Explore my work and development journey</p>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <span class="project-badge">Web Development</span>
+                    <h3 class="project-title">Responsive Websites</h3>
+                    <p class="project-description">
+                        Built fully responsive websites using HTML, CSS, and JavaScript with mobile-first design
+                        approach
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                        <span class="tech-badge">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-badge">Design Implementation</span>
+                    <h3 class="project-title">Figma to Code</h3>
+                    <p class="project-description">
+                        Transformed complex Figma designs into pixel-perfect, working web pages
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Figma</span>
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-badge">Design</span>
+                    <h3 class="project-title">UI/UX Prototypes</h3>
+                    <p class="project-description">
+                        Designed user interfaces and interactive prototypes using Figma for various web applications
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Figma</span>
+                        <span class="tech-badge">UI/UX</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-badge">Practice</span>
+                    <h3 class="project-title">Front-end Practice Projects</h3>
+                    <p class="project-description">
+                        Created multiple projects to practice and improve front-end development skills
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                        <span class="tech-badge">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-badge">Competition</span>
+                    <h3 class="project-title">Coding Challenges</h3>
+                    <p class="project-description">
+                        Participated in hackathons and coding challenges to solve real-world problems
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">Problem Solving</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-badge">Web Development</span>
+                    <h3 class="project-title">Responsive Layouts</h3>
+                    <p class="project-description">
+                        Developed modern, responsive page layouts that adapt to different screen sizes
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">CSS</span>
+                        <span class="tech-badge">Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+
+            <div class="contact-grid">
+                <div class="card">
+                    <h3 class="card-title">Get In Touch</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <p class="contact-label">Phone</p>
+                            <p class="contact-value">+251-9 07688605</p>
+                        </div>
+                        <div class="contact-item">
+                            <p class="contact-label">Email</p>
+                            <a href="mailto:elady473@gmail.com" class="contact-link">elady473@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <p class="contact-label">Location</p>
+                            <p class="contact-value">Addis Ababa, Ethiopia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Connect With Me</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/elady473_art" target="_blank" rel="noopener noreferrer"
+                            class="social-link">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/elady473_art</span>
+                        </a>
+
+                        <a href="https://t.me/Ladyti24" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                            <span>@Ladyti24</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/emebet-mesfin-780483358?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>Emebet Mesfin</span>
+                        </a>
+
+                        <a href="mailto:elady473@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>elady473@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Emebet Mesfin. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/elady473_art" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://t.me/Ladyti24" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/emebet-mesfin-780483358?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:elady473@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
